@@ -276,11 +276,12 @@ Depois configure os atalhos:
 - [Método PARA](https://fortelabs.com/blog/para/) - Organização de conhecimento
 - [The Whole and the Part](https://github.com/Felipeness/the-whole-and-the-part) - Meu livro sobre arquitetura holonômica
 
+
 ---
 
 ## Quem sou eu
 
-**Felipe** - Solution Architect / Staff Engineer com 10+ anos de experiência. TypeScript, NestJS, React, Go. Contribuidor do [Node.js core](https://github.com/nodejs/node). Autor de [The Whole and the Part](https://github.com/Felipeness/the-whole-and-the-part), um livro sobre arquitetura holonômica.
+**Felipe** - Solution Architect / Staff Engineer com 10+ anos de experiência. TypeScript, NestJS, React, Go. Autor de [The Whole and the Part](https://github.com/Felipeness/the-whole-and-the-part), um livro sobre arquitetura holonômica.
 
 Se esse repo te ajudou, deixa uma star. Se seu Desktop tem 150+ itens, não se sinta mal. O meu também tinha.
 
