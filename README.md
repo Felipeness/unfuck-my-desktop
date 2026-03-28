@@ -82,11 +82,11 @@ Desktop/
 
 Todas gratuitas. Zero desculpa pra não usar.
 
-#### Flow Launcher — `Alt + Space`
+#### [Flow Launcher](https://www.flowlauncher.com/) - `Alt + Space`
 
 O assassino de ícones no Desktop. Você não precisa de **nenhum** atalho na área de trabalho quando tem um launcher.
 
-`Alt + Space` → digita o nome → Enter. VS Code, Slack, Postman, qualquer coisa. Mais rápido que procurar com o mouse. Sempre.
+`Alt + Space` > digita o nome > Enter. VS Code, Slack, Postman, qualquer coisa. Mais rápido que procurar com o mouse. Sempre.
 
 > **Por que não PowerToys Run?** Flow Launcher tem plugin store integrada, comunidade maior, e plugins pra Everything, Obsidian, Shell. PowerToys Run é bom, mas o Flow é melhor.
 
@@ -94,24 +94,24 @@ O assassino de ícones no Desktop. Você não precisa de **nenhum** atalho na á
 
 ---
 
-#### Everything — `Ctrl + Alt + E`
+#### [Everything](https://www.voidtools.com/) - `Ctrl + Alt + E`
 
 Se você usa o Windows Search padrão, eu sinto muito por você.
 
 Everything indexa **todos** os seus arquivos em segundos e retorna resultados enquanto você digita. É absurdamente rápido.
 
 ```
-okr ext:pdf          → todos os PDFs com "okr" no nome
-dm:today             → tudo que modifiquei hoje
-auth0 path:docs      → "auth0" só dentro de docs/
-size:>100mb          → achando o que tá comendo seu SSD
+okr ext:pdf          > todos os PDFs com "okr" no nome
+dm:today             > tudo que modifiquei hoje
+auth0 path:docs      > "auth0" só dentro de docs/
+size:>100mb          > achando o que tá comendo seu SSD
 ```
 
 **Instalar:** `winget install voidtools.Everything`
 
 ---
 
-#### PowerToys — Vários atalhos
+#### [PowerToys](https://github.com/microsoft/PowerToys) - Vários atalhos
 
 Canivete suíço da Microsoft. Uns 30 módulos, mas esses são os que eu realmente uso:
 
@@ -121,7 +121,7 @@ Canivete suíço da Microsoft. Uns 30 módulos, mas esses são os que eu realmen
 | **Color Picker** | `Win + Shift + C` | Pega qualquer cor na tela (HEX, RGB, HSL) |
 | **Peek** | `Ctrl + Space` | Preview de arquivo sem abrir (PDFs, imagens, código) |
 | **Always On Top** | `Win + Ctrl + T` | Fixa janela no topo |
-| **Text Extractor** | `Win + Shift + T` | OCR — extrai texto de qualquer lugar da tela |
+| **Text Extractor** | `Win + Shift + T` | OCR: extrai texto de qualquer lugar da tela |
 | **File Locksmith** | Clique direito | Mostra quem tá travando o arquivo |
 | **Advanced Paste** | `Win + Shift + V` | Cola como texto puro, JSON, Markdown |
 
@@ -129,7 +129,7 @@ Canivete suíço da Microsoft. Uns 30 módulos, mas esses são os que eu realmen
 
 ---
 
-#### Ditto — `Ctrl + Alt + V`
+#### [Ditto](https://ditto-cp.sourceforge.io/) - `Ctrl + Alt + V`
 
 Histórico de clipboard ilimitado. Tudo que você copia fica salvo e pesquisável.
 
@@ -141,11 +141,11 @@ O `Win + V` nativo do Windows tem limite de 25 itens. O Ditto não tem limite.
 
 ---
 
-#### EarTrumpet
+#### [EarTrumpet](https://eartrumpet.app/)
 
 Controle de volume **por app**. Baixa o Slack sem mexer na música. Muta o Chrome mas mantém o terminal com som.
 
-Clica no ícone de volume na system tray — ele substitui o mixer nativo com algo que realmente funciona.
+Clica no ícone de volume na system tray e ele substitui o mixer nativo com algo que realmente funciona.
 
 **Instalar:** `winget install File-New-Project.EarTrumpet`
 
@@ -157,15 +157,15 @@ Todas as ferramentas seguem o mesmo padrão: `Ctrl + Alt + letra`.
 
 | Atalho | App | Lógica |
 |--------|-----|--------|
-| `Ctrl + Alt + T` | Windows Terminal | **T**erminal |
-| `Ctrl + Alt + E` | Everything | **E**verything |
-| `Ctrl + Alt + V` | Ditto | Colar com histórico (**V** de paste) |
-| `Alt + Space` | Flow Launcher | Abrir qualquer coisa |
-| `Win + Shift + C` | Color Picker | **C**or |
-| `Win + Shift + T` | Text Extractor | **T**exto (OCR) |
-| `Win + Ctrl + T` | Always On Top | **T**opo |
+| `Ctrl + Alt + T` | [Windows Terminal](https://github.com/microsoft/terminal) | **T**erminal |
+| `Ctrl + Alt + E` | [Everything](https://www.voidtools.com/) | **E**verything |
+| `Ctrl + Alt + V` | [Ditto](https://ditto-cp.sourceforge.io/) | Colar com histórico (**V** de paste) |
+| `Alt + Space` | [Flow Launcher](https://www.flowlauncher.com/) | Abrir qualquer coisa |
+| `Win + Shift + C` | Color Picker ([PowerToys](https://github.com/microsoft/PowerToys)) | **C**or |
+| `Win + Shift + T` | Text Extractor ([PowerToys](https://github.com/microsoft/PowerToys)) | **T**exto (OCR) |
+| `Win + Ctrl + T` | Always On Top ([PowerToys](https://github.com/microsoft/PowerToys)) | **T**opo |
 
-A consistência importa. Quando todos os atalhos seguem um padrão, você não precisa memorizar — você deduz.
+A consistência importa. Quando todos os atalhos seguem um padrão, você não precisa memorizar, você deduz.
 
 ---
 
@@ -173,7 +173,7 @@ A consistência importa. Quando todos os atalhos seguem um padrão, você não p
 
 O Nissan GT-R era bonito. Mas meu Desktop não é uma revista de carros.
 
-Eu escrevi [um livro](https://github.com/Felipeness/the-whole-and-the-part) sobre sistemas holonômicos — a ideia de que cada parte contém o todo, e o todo emerge das partes. Fractais, auto-similaridade, emergência.
+Eu escrevi [um livro](https://github.com/Felipeness/the-whole-and-the-part) sobre sistemas holonômicos, a ideia de que cada parte contém o todo, e o todo emerge das partes. Fractais, auto-similaridade, emergência.
 
 Então troquei por um wallpaper que representa isso: uma espiral geométrica recursiva onde cada camada contém o mesmo padrão em escala menor. Dourado sobre navy escuro.
 
@@ -203,15 +203,15 @@ Montei uma [coleção de 13 wallpapers](wallpapers/) com temas que fazem sentido
 
 Pequenas mudanças que fazem diferença:
 
-- **Alinhamento à esquerda** — ícones não mudam de posição quando add/remove pins
-- **Widgets desativados** — são ruído de notícia, não produtividade
-- **Chat desativado** — já tenho Slack
-- **Task View desativado** — uso `Win+Tab` quando preciso
-- **Busca como ícone** — a barra completa desperdiça espaço (uso Flow Launcher)
+- **Alinhamento à esquerda** - ícones não mudam de posição quando add/remove pins
+- **Widgets desativados** - são ruído de notícia, não produtividade
+- **Chat desativado** - já tenho Slack
+- **Task View desativado** - uso `Win+Tab` quando preciso
+- **Busca como ícone** - a barra completa desperdiça espaço (uso Flow Launcher)
 
 ---
 
-### 6. Reestruturei meu Obsidian
+### 6. Reestruturei meu [Obsidian](https://obsidian.md/)
 
 Antes: 20 notas jogadas numa pasta com nome errado (`Obidian`).
 
@@ -232,12 +232,12 @@ obsidian-vault/
 ```
 
 **Plugins essenciais que instalei:**
-- **QuickAdd** — captura rápida via hotkey global (substitui Sticky Notes)
-- **Dataview** — query engine pro vault
-- **Templater** — templates dinâmicos com JavaScript
-- **Calendar** — visualização de daily notes
-- **Excalidraw** — diagramas dentro do Obsidian
-- **Obsidian Git** — backup automático
+- [QuickAdd](https://github.com/chhoumann/quickadd) - captura rápida via hotkey global (substitui Sticky Notes)
+- [Dataview](https://github.com/blacksmithgu/obsidian-dataview) - query engine pro vault
+- [Templater](https://github.com/SilentVoid13/Templater) - templates dinâmicos com JavaScript
+- [Calendar](https://github.com/liamcain/obsidian-calendar-plugin) - visualização de daily notes
+- [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) - diagramas dentro do Obsidian
+- [Obsidian Git](https://github.com/Vinzent03/obsidian-git) - backup automático
 
 ---
 
@@ -258,21 +258,34 @@ mkdir dev, docs, personal, tools, archive
 ```
 
 Depois configure os atalhos:
-1. **Flow Launcher**: já vem com `Alt + Space`
-2. **Everything**: Options → Keyboard → New Window Hotkey → `Ctrl+Alt+E`
-3. **Ditto**: System tray → Options → Keyboard Shortcuts → `Ctrl+Alt+V`
+1. **[Flow Launcher](https://www.flowlauncher.com/)**: já vem com `Alt + Space`
+2. **[Everything](https://www.voidtools.com/)**: Options > Keyboard > New Window Hotkey > `Ctrl+Alt+E`
+3. **[Ditto](https://ditto-cp.sourceforge.io/)**: System tray > Options > Keyboard Shortcuts > `Ctrl+Alt+V`
 4. **Terminal**: Crie um shortcut do `wt.exe` no Start Menu com hotkey `Ctrl+Alt+T`
+
+---
+
+## Links úteis
+
+- [Flow Launcher](https://www.flowlauncher.com/) - Launcher universal
+- [Everything](https://www.voidtools.com/) - Busca instantânea de arquivos
+- [PowerToys](https://github.com/microsoft/PowerToys) - Canivete suíço da Microsoft
+- [Ditto](https://ditto-cp.sourceforge.io/) - Clipboard manager
+- [EarTrumpet](https://eartrumpet.app/) - Volume por app
+- [Obsidian](https://obsidian.md/) - Second brain em Markdown
+- [Método PARA](https://fortelabs.com/blog/para/) - Organização de conhecimento
+- [The Whole and the Part](https://github.com/Felipeness/the-whole-and-the-part) - Meu livro sobre arquitetura holonômica
 
 ---
 
 ## Quem sou eu
 
-**Felipe** — Solution Architect / Staff Engineer com 10+ anos de experiência. TypeScript, NestJS, React, Go. Contribuidor do Node.js core. Autor de [The Whole and the Part](https://github.com/Felipeness/the-whole-and-the-part), um livro sobre arquitetura holonômica.
+**Felipe** - Solution Architect / Staff Engineer com 10+ anos de experiência. TypeScript, NestJS, React, Go. Contribuidor do [Node.js core](https://github.com/nodejs/node). Autor de [The Whole and the Part](https://github.com/Felipeness/the-whole-and-the-part), um livro sobre arquitetura holonômica.
 
-Se esse repo te ajudou, deixa uma star. Se seu Desktop tem 150+ itens, não se sinta mal — o meu também tinha.
+Se esse repo te ajudou, deixa uma star. Se seu Desktop tem 150+ itens, não se sinta mal. O meu também tinha.
 
 ---
 
 ## License
 
-MIT — use, adapte, compartilhe. Seu Desktop merece.
+MIT - use, adapte, compartilhe. Seu Desktop merece.
