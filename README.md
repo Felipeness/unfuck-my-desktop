@@ -62,7 +62,7 @@ Desktop/
 │   ├── learning/     # Livros, study guides, bootcamps
 │   └── holonomic-book/ # Meu livro
 │
-├── personal/         # Vida pessoal
+├── persona/          # Vida pessoal
 │   ├── medical/      # Laudos, consultas
 │   ├── financial/    # Certificados digitais, documentos
 │   ├── academic/     # TCC, trabalhos da faculdade
@@ -74,7 +74,7 @@ Desktop/
 └── obsidian-vault/   # Second brain (PARA method)
 ```
 
-**A regra:** se eu preciso de algo, eu sei em qual contexto da minha vida aquilo existe. Trabalho? `docs/superlogica/`. Saúde? `personal/medical/`. Código? `dev/`. Sem pensar.
+**A regra:** se eu preciso de algo, eu sei em qual contexto da minha vida aquilo existe. Trabalho? `docs/superlogica/`. Saúde? `persona/medical/`. Código? `dev/`. Sem pensar.
 
 ---
 
@@ -254,7 +254,7 @@ winget install Ditto.Ditto
 winget install File-New-Project.EarTrumpet
 
 # Criar estrutura de pastas (adapte pro seu contexto)
-mkdir dev, docs, personal, tools, archive
+mkdir dev, docs, persona, tools, archive
 ```
 
 Depois configure os atalhos:
